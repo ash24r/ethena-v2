@@ -1,0 +1,36 @@
+{
+	"language": "Solidity",
+	"settings": {
+		"remappings": [
+			"ds-test/=lib/forge-std/lib/ds-test/src/",
+			"forge-std/=lib/forge-std/src/",
+			"@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+			"erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+			"openzeppelin-contracts/=lib/openzeppelin-contracts/",
+			"openzeppelin/=lib/openzeppelin-contracts/contracts/"
+		],
+		"optimizer": {
+			"enabled": true,
+			"runs": 20000
+		},
+		"metadata": {
+			"useLiteralContent": false,
+			"bytecodeHash": "ipfs",
+			"appendCBOR": true
+		},
+		"outputSelection": {
+			"*": {
+				"*": [
+					"evm.bytecode",
+					"evm.deployedBytecode",
+					"devdoc",
+					"userdoc",
+					"metadata",
+					"abi"
+				]
+			}
+		},
+		"evmVersion": "shanghai",
+		"libraries": {}
+	}
+}
